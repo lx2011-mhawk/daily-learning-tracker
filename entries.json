@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-04",
+    "topic": "Day 01 - Python Basics, NumPy & Pandas",
+    "description": "Learned basic Python lists and functions, practiced NumPy arrays and filtering, and tried simple Pandas DataFrames and groupby.",
+    "practiced": "Practiced small code snippets",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-04_day_01_python_numpy_pandas.py",
+    "source_file": "",
+    "created_at": "2026-12-04T15:34:02",
+    "updated_at": "2026-12-04T15:34:02"
+  }
+]
