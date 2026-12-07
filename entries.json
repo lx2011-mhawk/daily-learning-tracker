@@ -9,5 +9,16 @@
     "source_file": "",
     "created_at": "2026-12-04T15:34:02",
     "updated_at": "2026-12-04T15:34:02"
+  },
+  {
+    "id": 2,
+    "date": "2026-12-07",
+    "topic": "Day 02 - Pandas Cleaning, Merging & Matplotlib",
+    "description": "Practiced handling missing values and duplicates in Pandas, merging two tables, and making a basic bar chart with Matplotlib.",
+    "practiced": "Practiced data cleaning and plotting snippets",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-07_day_02_data_cleaning_matplotlib.py",
+    "source_file": "",
+    "created_at": "2026-12-07T11:25:09",
+    "updated_at": "2026-12-07T11:25:09"
   }
 ]
