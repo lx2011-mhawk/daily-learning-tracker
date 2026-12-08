@@ -20,5 +20,16 @@
     "source_file": "",
     "created_at": "2026-12-07T11:25:09",
     "updated_at": "2026-12-07T11:25:09"
+  },
+  {
+    "id": 3,
+    "date": "2026-12-08",
+    "topic": "Day 03 - Python Dicts, JSON & Pandas",
+    "description": "Practiced Python dictionaries, JSON parsing, try/except error handling, and sorting and grouping data in Pandas.",
+    "practiced": "Tried dict, json and pandas examples",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-08_day_03_dicts_json_pandas.py",
+    "source_file": "",
+    "created_at": "2026-12-08T14:10:02",
+    "updated_at": "2026-12-08T14:10:02"
   }
 ]
