@@ -31,5 +31,16 @@
     "source_file": "",
     "created_at": "2026-12-08T14:10:02",
     "updated_at": "2026-12-08T14:10:02"
+  },
+  {
+    "id": 4,
+    "date": "2026-12-09",
+    "topic": "Day 04 - Python Dates, Pandas Strings & SQLite",
+    "description": "Practiced date formatting, cleaning text and date columns in Pandas, and basic SQLite table creation and SELECT queries.",
+    "practiced": "Tried date, string cleanup and sqlite examples",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-09_day_04_dates_strings_sqlite.py",
+    "source_file": "",
+    "created_at": "2026-12-09T16:50:43",
+    "updated_at": "2026-12-09T16:50:43"
   }
 ]
