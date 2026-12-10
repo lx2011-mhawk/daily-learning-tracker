@@ -42,5 +42,16 @@
     "source_file": "",
     "created_at": "2026-12-09T16:50:43",
     "updated_at": "2026-12-09T16:50:43"
+  },
+  {
+    "id": 5,
+    "date": "2026-12-10",
+    "topic": "Day 05 - Regex, Pathlib, ML & Tokenization",
+    "description": "Practiced regex matching and masking, pathlib/os file checks, datetime timedelta, json.dumps, train_test_split with LinearRegression, basic NLP word counts, and token counting with tiktoken.",
+    "practiced": "Tried regex, pathlib, ML and token examples",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-10_day_05_regex_pathlib_ml_tokens.py",
+    "source_file": "",
+    "created_at": "2026-12-10T21:46:46",
+    "updated_at": "2026-12-10T21:46:46"
   }
 ]
