@@ -86,5 +86,16 @@
     "source_file": "",
     "created_at": "2026-12-13T18:46:15",
     "updated_at": "2026-12-13T18:46:15"
+  },
+  {
+    "id": 9,
+    "date": "2026-12-14",
+    "topic": "Day 09 - Prompts, Pydantic & Text Chunking",
+    "description": "Practiced building system/user prompt messages, validating structured JSON output with Pydantic, and splitting text into overlapping chunks for RAG.",
+    "practiced": "Tried prompt, pydantic and chunking examples",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-14_day_09_prompts_pydantic_chunking.py",
+    "source_file": "",
+    "created_at": "2026-12-14T19:42:18",
+    "updated_at": "2026-12-14T19:42:18"
   }
 ]
