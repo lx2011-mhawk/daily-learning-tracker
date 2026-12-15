@@ -97,5 +97,16 @@
     "source_file": "",
     "created_at": "2026-12-14T19:42:18",
     "updated_at": "2026-12-14T19:42:18"
+  },
+  {
+    "id": 10,
+    "date": "2026-12-15",
+    "topic": "Day 10 - Embeddings, Cosine Similarity & Mini RAG Search",
+    "description": "Practiced turning text chunks into numeric vectors, calculating cosine similarity with NumPy, and pulling top matching chunks into a RAG prompt.",
+    "practiced": "Tried embeddings, cosine similarity and RAG examples",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-15_day_10_embeddings_cosine_rag.py",
+    "source_file": "",
+    "created_at": "2026-12-15T21:17:42",
+    "updated_at": "2026-12-15T21:17:42"
   }
 ]
