@@ -108,5 +108,16 @@
     "source_file": "",
     "created_at": "2026-12-15T21:17:42",
     "updated_at": "2026-12-15T21:17:42"
+  },
+  {
+    "id": 11,
+    "date": "2026-12-16",
+    "topic": "Day 11 - LLM API Calls, Token Counting & Response Parsing",
+    "description": "Practiced building messages for LLM APIs, counting tokens with tiktoken, and parsing JSON responses for content and usage stats.",
+    "practiced": "Tried LLM API, token counting and response parsing examples",
+    "link": "https://github.com/lx2011-mhawk/daily-learning-tracker/blob/main/practice/2026-12-16_day_11_llm_api_tokens_response.py",
+    "source_file": "",
+    "created_at": "2026-12-16T10:00:00",
+    "updated_at": "2026-12-16T10:00:00"
   }
 ]
